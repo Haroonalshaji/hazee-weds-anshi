@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation | Hazee & Anshitha</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="invitation-wrapper">
+        <header class="hero">
+            <div class="hero-content">
+                <div class="bismillah">﷽</div>
+                <h3 class="save-date">Save the Date</h3>
+                <h1 class="couple-names">Hazee <span class="ampersand">&</span> Anshitha</h1>
+                <p class="invite-text">We cordially invite you to share our joy as we begin our new life together.</p>
+                <div class="date-container">
+                    <span class="day">27</span>
+                    <span class="month">April</span>
+                    <span class="year">2026</span>
+                </div>
+            </div>
+            <div class="overlay"></div>
+        </header>
+
+        <section class="details-section">
+            <div class="event-details">
+                <div class="venue-info">
+                    <h3>The Venue</h3>
+                    <p><strong>Royal Palace Auditorium</strong></p>
+                    <p>Thonnurkara, Chelakkara</p>
+                </div>
+            </div>
+
+            <div class="cta-group">
+                <a href="https://goo.gl/maps/search/Royal+Palace+Auditorium,+Thonnurkara,+Chelakkara" target="_blank" class="btn btn-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    Get Location
+                </a>
+                <button id="openRsvp" class="btn btn-secondary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    RSVP Now
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <!-- RSVP Modal -->
+    <div class="modal-overlay" id="rsvpModal">
+        <div class="modal">
+            <button class="close-modal" id="closeRsvp">&times;</button>
+            <h2>RSVP</h2>
+            <p>Please let us know if you can make it!</p>
+            <form id="rsvpForm" action="thank-you.html">
+                <div class="form-group">
+                    <label for="guestName">Full Name</label>
+                    <input type="text" id="guestName" required placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="attending">Will you attend?</label>
+                    <select id="attending" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option value="yes">Joyfully Accept</option>
+                        <option value="no">Regretfully Decline</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="guestCount">Number of Guests</label>
+                    <input type="number" id="guestCount" min="1" max="10" placeholder="1" required>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Send Response</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
